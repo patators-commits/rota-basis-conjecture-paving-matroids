@@ -1,0 +1,32 @@
+{
+  "title": "Rota\u2019s Basis Conjecture for Pairwise Disjoint Bases of Finite-Rank Paving Matroids",
+  "upload_type": "software",
+  "description": "<p>Machine-checked Lean 4.37.1 formalization of Rota\u2019s Basis Conjecture for Pairwise Disjoint Bases of Finite-Rank Paving Matroids (proved theorems: PavingRota.rota_basis_paving). For nonempty \\(I\\), the base enumerations make `Paving` equivalent to standard paving, and the simultaneous decomposition into transversal bases requires genuine combinatorial work. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.CO",
+    "cs.CC"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/rota-basis-conjecture-paving-matroids",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
