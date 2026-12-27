@@ -1,5 +1,6 @@
 # Rota’s Basis Conjecture for Pairwise Disjoint Bases of Finite-Rank Paving Matroids
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25681871.svg)](https://doi.org/10.5281/zenodo.25681871)
 [![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
